@@ -1,0 +1,26 @@
+git init
+git config --global user.name "Shahil-droid"
+git config --global user.email "shahilahammad@gmail.com"
+git config --list
+git status
+git add -A  /  git add c2.jpg index.html
+git commit -m "message"
+git remote add "name" "path"
+git push "name" master
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+https://github.com/Shahil-droid/python.git
